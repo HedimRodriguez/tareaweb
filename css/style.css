@@ -1,0 +1,88 @@
+*{
+    margin: 0px;
+}
+/*
+body{
+    background-color:black;
+    border: 10px;
+    margin: 20px;
+    border-color: white;
+    padding: 20px;
+    border-style:double;
+}*/
+.c1{
+    background-color: rgb(133, 227, 255);
+    /*margin: 20px;
+    padding-top: 20px;
+    padding-bottom: 50px;
+    padding-left: 80;
+    padding-right: 30px;
+    border: 10px;
+    border-color: rgb(255, 0, 0);
+    border-style: inset;
+    border-radius: 30px;
+    */
+}
+.c2{
+    padding: 10px;
+    background-color: yellowgreen;
+    /*
+    border-style: outset;
+    border-color: darkred;
+    border-radius: 50px;
+    margin: 20px;
+    */
+
+}
+.c2-1{
+    background-color:azure ;
+    padding: 20px;
+    margin: 20px;
+    border: 9px;
+    border-style: dashed;
+    border-color: blanchedalmond;
+}
+.c2-2{
+    background-color:rgb(37, 83, 83) ;
+    padding: 20px;
+    margin: 20px;
+    border: 7px;
+    border-style: initial;
+    border-color: darkgrey;
+}
+.c3{
+    padding: 10px;
+    background-color: rosybrown;
+    /*
+    border-style: outset;
+    border-color: olive;
+    border-radius: 50px;
+    margin: 20px;
+*/
+}
+.hijo{
+    background-color: #111254;
+    padding: 20px;
+    border: 5px;
+    border-style: groove;
+    border-radius: 50px;
+}
+.c4{
+    text-align: center;
+    padding: 10px;
+    background-color: red;
+    border-style: outset;
+    /*border-color: orchid;*/
+    border-radius: 50px;
+    margin: 20px;
+
+}
+.amarillo{
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 900px;
+}
+.verde{
+    background-color: green;
+    border-radius: 900px;
+}
